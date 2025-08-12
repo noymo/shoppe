@@ -12,9 +12,5 @@
   background-color: black;
   color: white;
   font-family: "DM-Sans", sans-serif;
-
-  .test-element {
-    @include header.test-header;
-  }
 }
 

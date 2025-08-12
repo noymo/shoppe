@@ -1,5 +1,5 @@
 body {
-  @include fluid-text(20, 14)
+  // @include fluid-text(20, 14);
 
   font-family: var(--font-family-base);
   font-weight: 400;
@@ -14,21 +14,21 @@ a {
 }
 
 h1 {
-  @include fluid-text(33, 20)
+  // @include fluid-text(33, 20);
   font-weight: 500;
 }
 
 h2 {
-  @include fluid-text(26, 16)
+  // @include fluid-text(26, 16);
   font-weight: 400;
 }
 
 h3 {
-  @include fluid-text(20, 14)
+  // @include fluid-text(20, 14);
   font-weight: 400;
 }
 
 h4 {
-  @include fluid-text(16, 12)
+  // @include fluid-text(16, 12);
   font-weight: 400;
 }
