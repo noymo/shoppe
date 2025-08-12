@@ -1,8 +1,20 @@
 @use "reset";
+@use "Fonts";
+
+@import 'normalize', 'veriables', 'media', 'utils', 'globals';
+
+@import 'Fonts/blocks/header';
+
 
 #app {
   width: 100vw;
   height: 100vh;
   background-color: black;
   color: white;
+  font-family: "DM-Sans", sans-serif;
+
+  .test-element {
+    @include header.test-header;
+  }
 }
+
