@@ -1,10 +1,4 @@
 @use "reset";
-@use "Fonts";
-
-@import 'normalize', 'veriables', 'media', 'utils', 'globals';
-
-@import 'Fonts/blocks/header';
-
 
 #app {
   width: 100vw;
@@ -14,3 +8,241 @@
   font-family: "DM-Sans", sans-serif;
 }
 
+.body {
+  font-size: 20px;
+  color: black;
+}
+
+.header_container {
+  max-width: 1248px;
+  margin: 0 auto;
+}
+
+.header__menu {
+  display: flex;
+  justify-content: space-between;
+}
+
+.header__inner {
+  padding: 66px 0;
+}
+
+.header_logo {
+  display: flex;
+  align-items: center;
+}
+
+.header_menu-list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+.menu_wall {
+  padding-right: 78px;
+  padding-left: 78px;
+}
+
+.header_item2 {
+  padding-right: 39px;
+}
+
+.header_menu-link {
+  font-size: 16px;
+  font-family: "DM-Sans", sans-serif;
+  height: 400vh;
+  text-decoration: none;
+  color: black;
+}
+
+//main//
+
+.header_main {
+  max-width: 1248px;
+  padding: 0 96px;
+  margin: 0 auto;
+}
+
+.about_name {
+  font-size: 33px;
+  font-family: "DM-Sans", sans-serif;
+  font-weight: 500;
+  margin-bottom: 16px;
+}
+
+.about_price {
+  font-size: 26px;
+  font-family: "DM-Sans", sans-serif;
+  font-weight: 400;
+  margin-bottom: 48px;
+
+}
+
+.about {
+  margin-bottom: 135px;
+}
+
+.container_big {
+  background-image: url("/images/facegirl.png");
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+  min-height: 646px;
+  max-width: 1248px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.container_pages {
+  display: flex;
+  justify-content: center;
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.circle {
+  height: 9px;
+  width: 9px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  margin-right: 13px;
+}
+
+.circle1 {
+  height: 16px;
+  width: 16px;
+  border: 1px solid #ffffff;
+  border-radius: 50%;
+  background: transparent;
+  margin-right: 13px;
+  position: relative;
+  bottom: 5px;
+}
+
+.circle:last-child {
+  margin-right: 0;
+}
+
+.about_top {
+  text-align: left;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 646px;
+  padding-left: 39px;
+}
+
+.button_text {
+  font-size: 20px;
+  font-family: "DM-Sans", sans-serif;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.button_item {
+  background-color: transparent;
+  border: 2px solid white;
+  padding: 31px 13px;
+  border-radius: 6px;
+  min-height: 53px;
+  max-width: 193px;
+}
+
+.container_products {
+  max-width: 1248px;
+  margin: 0 auto;
+  background-color: #ffffff;
+}
+
+.text_products {
+  font-size: 33px;
+  font-family: "DM-Sans", sans-serif;
+  font-weight: 500;
+  color: #000000;
+  padding-bottom: 39px;
+}
+
+.alltext_products {
+  font-size: 26px;
+  font-family: "DM-Sans", sans-serif;
+  font-weight: 500;
+  color: #A18A68;
+  padding-bottom: 47px;
+}
+
+.product_header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(250px, 1fr));
+}
+
+.products_card {
+  padding-bottom: 86px;
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+}
+
+.products_card:hover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.6);
+}
+
+.icon_card {
+  position: absolute;
+  top: 30%;
+  left: 47%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 30px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.products_card:hover .icon_card {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.price_old {
+  color: #D82700;
+  text-decoration: line-through;
+}
+
+.price_old, .price_new {
+  display: inline-block;
+  margin-right: 10px;
+  font-size: 20px;
+  font-family: "DM-Sans", sans-serif;
+  font-weight: 500;
+  line-height: 26px;
+}
+
+.products_name {
+  padding: 24px 0 16px 0;
+  font-size: 20px;
+  font-family: "DM-Sans", sans-serif;
+  font-weight: 400;
+  line-height: 26px;
+
+}
+
+.price_new {
+  color: #A18A68;
+  font-size: 20px;
+  font-family: "DM-Sans", sans-serif;
+  font-weight: 500;
+  line-height: 26px;
+}

@@ -8,59 +8,142 @@
 </head>
 <body>
 <header class="header test-header">
-    <h1 class="title">Shoppe</h1>
-    <div class="header__inner container">
-        <nav class="header__menu hidder_mobile">
-            <ul class="header_menu-list">
-                <li class="header_item">
-                    <a href="/" class="header_menu-link">Shop</a>
-                </li>
-                <li class="header_item">
-                    <button class="header__button button button-transparent hidden-mobile"
-                            type="button"
-                    >
-                        Корзина
-                    </button>
-                    <button class="button__burger-menu burger-button visible-mobile"
-                            type="button"
-                            onclick="mobileOverlay.showModal()"
-                    >
-                        <span class="visually-hidden">Open navigation menu</span>
-                    </button>
-                </li>
-                <li class="header_item">
-                    <a href="/" class="header_menu-link">ЛК</a>
-                </li>
-            </ul>
-        </nav>
+    <div class="header_container">
+        <div class="header__inner">
+            <nav class="header__menu hidder_mobile">
+                <a class="header_logo" href="#">
+                    <img src="images/shoppe.png" alt="#">
+                </a>
+                <ul class="header_menu-list">
+                    <li class="header_item">
+                        <a href="#" class="header_menu-link">Shop</a>
+                    </li>
+                    <img class=menu_wall src="images/Line2.png" alt="#">
+                    <li class="header_item2">
+                        <button class="header__button button button-transparent hidden-mobile">
+                            <img src="images/shopping-cart.png" alt="#">
+                        </button>
+                    </li>
+                    <li class="header_item">
+                        <a href="#" class="header_menu-link">
+                            <img src="images/chelik.png" alt="#">
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
     </div>
 </header>
 
 <dialog class="mobile-overlay visible-mobile" id="mobileOverlay">
-    <form  class="mobile-overlay__close-button-wrapper" method="dialog">
-        <button class="mobile-overlay__close-button cross-button"
-        type="submit"
-        >
+    <form class="mobile-overlay__close-button-wrapper" method="dialog">
+        <button class="mobile-overlay__close-button cross-button">
             <span class="visuality-hidden">Close navigation menu</span>
         </button>
     </form>
     <div class="mobile-overlay__body">
         <ul class="mobile-overlay__list">
             <li class="mobile-overlay__item">
-                <a href="/" class="mobile-overlay__link">КОРЗИНА</a>
+                <a href="#" class="mobile-overlay__link">КОРЗИНА</a>
             </li>
         </ul>
     </div>
 </dialog>
+
+<main class="main">
+    <section class="about">
+        <div class="container_big">
+            <div class="container_pages">
+                <span class="circle1"></span>
+                <span class="circle"></span>
+                <span class="circle"></span>
+                <span class="circle"></span>
+                <span class="circle"></span>
+            </div>
+            <div class="about_top">
+                <h1 class="about_name">Gold big hoops</h1>
+                <p class="about_price">$ 68,00 </p>
+                <button class="button_item">
+                    <span class="button_text">View Product</span>
+                </button>
+            </div>
+        </div>
+    </section>
+    <section class="container_products">
+        <div class="product_header">
+            <span class="text_products">Shop The Latest</span>
+            <span class="alltext_products">View All</span>
+        </div>
+        <div class="products">
+            <div class="products_card">
+                <img src="images/img1.png" alt="Lira Earrings">
+                <div class="icon_card">
+                    <span class="icon"><img src="images/shopping-cart.png" alt="cart"></span>
+                    <span class="icon"><img src="images/eyeyeyeye.png" alt="view"></span>
+                    <span class="icon"><img src="images/heart-svgrepo.png" alt="like"></span>
+                </div>
+                <h3 class="products_name">Lira Earrings</h3>
+                <p class="price_old">$29.00</p>
+                <p class="price_new">$20.00</p>
+            </div>
+            <div class="products_card">
+                <img src="images/img02.png" alt="Hal Earrings">
+                <div class="icon_card">
+                    <span class="icon"><img src="images/shopping-cart.png" alt="cart"></span>
+                    <span class="icon"><img src="images/eyeyeyeye.png" alt="view"></span>
+                    <span class="icon"><img src="images/heart-svgrepo.png" alt="like"></span>
+                </div>
+                <h3 class="products_name">Hal Earrings</h3>
+                <p class="price_new">$25.00</p>
+            </div>
+            <div class="products_card">
+                <img src="images/img3.png" alt="Kaede Hair Pin Set Of 3">
+                <div class="icon_card">
+                    <span class="icon"><img src="images/shopping-cart.png" alt="cart"></span>
+                    <span class="icon"><img src="images/eyeyeyeye.png" alt="view"></span>
+                    <span class="icon"><img src="images/heart-svgrepo.png" alt="like"></span>
+                </div>
+                <h3 class="products_name">Kaede Hair Pin Set Of 3 </h3>
+                <p class="price_new">$30.00</p>
+            </div>
+            <div class="products_card">
+                <img src="images/img4.png" alt="Hair Pin Set of 3">
+                <div class="icon_card">
+                    <span class="icon"><img src="images/shopping-cart.png" alt="cart"></span>
+                    <span class="icon"><img src="images/eyeyeyeye.png" alt="view"></span>
+                    <span class="icon"><img src="images/heart-svgrepo.png" alt="like"></span>
+                </div>
+                <h3 class="products_name">Hair Pin Set of 3</h3>
+                <p class="price_new">$30.00</p>
+            </div>
+            <div class="products_card">
+                <img src="images/img5.png" alt="Plaine Necklace">
+                <div class="icon_card">
+                    <span class="icon"><img src="images/shopping-cart.png" alt="cart"></span>
+                    <span class="icon"><img src="images/eyeyeyeye.png" alt="view"></span>
+                    <span class="icon"><img src="images/heart-svgrepo.png" alt="like"></span>
+                </div>
+                <h3 class="products_name">Plaine Necklace</h3>
+                <p class="price_new">$19.00</p>
+            </div>
+            <div class="products_card">
+                <div class="products_card">
+                    <img src="images/img7.png" alt="Yuki Hair Pin Set of 3">
+                    <div class="icon_card">
+                        <span class="icon"><img src="images/shopping-cart.png" alt="cart"></span>
+                        <span class="icon"><img src="images/eyeyeyeye.png" alt="view"></span>
+                        <span class="icon"><img src="images/heart-svgrepo.png" alt="like"></span>
+                    </div>
+                    <h3 class="products_name">Yuki Hair Pin Set of 3</h3>
+                    <p class="price_new">$29.00</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+</main>
+
+
+<!--тута будет жс подключен-->
 </body>
 </html>
-
-
-<!--		<a href="" class="header__logo logo" href="/">-->
-<!--			<img-->
-<!--					class="logo__image"-->
-<!--					src=""-->
-<!--					alt=""-->
-<!--					width="100" height="100" loading="lazy"-->
-<!--			/>-->
-<!--		</a>-->
